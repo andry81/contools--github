@@ -1,3 +1,6 @@
+2026.10.24:
+* changed: *.bat: switched to use `call_.bat` script
+
 2026.07.27:
 * fixed: scripts/*.bat: `TEMP_DIR` variable must has an absolute path to avoid error: `System ERROR: The system cannot find the path specified.`
 * fixed: *.bat: execution fixup
